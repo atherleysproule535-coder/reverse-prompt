@@ -14,7 +14,7 @@ Feed an image or video to your AI agent; it reverse-engineers the generation pro
 ## 安装
 
 ```bash
-npx skills add <your-github-username>/reverse-prompt
+npx skills add atherleysproule535-coder/reverse-prompt
 ```
 
 或手动把本目录放进你的 skills 文件夹（如 `~/.muse/skills/reverse-prompt/`）。
